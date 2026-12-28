@@ -8,7 +8,7 @@ I build systems that take messy operational work and turn it into something a te
 
 ## Now
 
-Building [Kranew](https://kranew.com), an AI Operations tool, and running operations software for a heavy-machinery hire company in Abu Dhabi.
+Building [Kranew](https://kranew.com), an AI Operations tool, and running operations software for a heavy-machinery hire company in Abu Dhabi. Just open-sourced **[Recall](https://github.com/waleedbin20/recall-local)** — also on [Product Hunt](https://www.producthunt.com/products/recall-34?launch=recall-2da22920-5795-4e33-8982-3092261913db) (scheduled Dec 29, 2026).
 
 ---
 
@@ -16,6 +16,7 @@ Building [Kranew](https://kranew.com), an AI Operations tool, and running operat
 
 | | | |
 |---|---|---|
+| **[Recall](https://github.com/waleedbin20/recall-local)** | Local-first memory and hardened mobile Remote Control for Claude Code, Antigravity, Codex, and ChatGPT exports. Also on [Product Hunt](https://www.producthunt.com/products/recall-34?launch=recall-2da22920-5795-4e33-8982-3092261913db) · [Demo video](https://recall-video.pages.dev/). | Electron · Next.js 15 · Python · SQLite/FTS5 |
 | **[Threshold](https://github.com/waleedbin20/threshold)** | Presence cards that only answer from claims you sealed. Every reply is cited, or it refuses. | Next.js · Supabase |
 | **[NAGT Voice Operations](https://github.com/waleedbin20/nagt-voice-operations)** | Live operations app for invoices, people, and day-to-day work. On Azure, with CI on every push. | React · Vite · TypeScript · Tailwind |
 | **[Mark43](https://github.com/waleedbin20/mark43)** | Public-safety briefings from live UK police, Gov.uk, and FBI crime data. The agent picks its own tools. | LangGraph · React · Chroma |
@@ -61,4 +62,4 @@ Also on the bench: a [LinkedIn campaign dashboard](https://github.com/waleedbin2
 
 ## Elsewhere
 
-[vergesphere.com](https://vergesphere.com)
+[vergesphere.com](https://vergesphere.com) · [Recall on Product Hunt](https://www.producthunt.com/products/recall-34?launch=recall-2da22920-5795-4e33-8982-3092261913db) · [Recall demo](https://recall-video.pages.dev/)
